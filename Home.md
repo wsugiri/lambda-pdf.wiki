@@ -5,9 +5,10 @@ This repository demonstrates how to create a Dockerized AWS Lambda function usin
 Structure
 The project has the following structure:
 
-`/lambda-pdf-generator
+```
+/lambda-pdf-generator
 ├── Dockerfile
 ├── src
 │   ├── app.js
 │   └── package.json
-`
+```
